@@ -1,5 +1,8 @@
 # NeuroAssist-AI
 
+<img width="1907" height="971" alt="image" src="https://github.com/user-attachments/assets/f24e05a3-0f9f-449e-8485-2001e79a81f2" />
+
+
 ## Overview
 NeuroAssist-AI is a domain-specific Retrieval-Augmented Generation platform designed for grounded mental-health and neuroscience assistance.
 
