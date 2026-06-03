@@ -1,7 +1,7 @@
 # NeuroAssist-AI
 
 <p align="center">
-  <img src="screenshots/homepage-dark.png" alt="NeuroAssist-AI Homepage" width="900"/>
+  <img width="1907" height="971" alt="image" src="https://github.com/user-attachments/assets/59360125-14bc-47f9-973a-5c185a6581a8" />
 </p>
 
 ## Overview
