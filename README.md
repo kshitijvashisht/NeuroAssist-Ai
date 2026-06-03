@@ -109,7 +109,7 @@ This architecture enables the system to combine knowledge retrieval with adaptiv
 
 ### Platform Interface
 
-![Homepage](screenshots/homepage-dark.png)
+<img width="1907" height="971" alt="image" src="https://github.com/user-attachments/assets/0907fb28-f153-4882-b0c4-00c8b3e6b8d5" />
 
 Production-ready conversational AI workspace supporting adaptive interaction modes.
 
@@ -117,7 +117,7 @@ Production-ready conversational AI workspace supporting adaptive interaction mod
 
 ### General Mode
 
-![General Mode](screenshots/general-mode.png)
+<img width="1909" height="966" alt="image" src="https://github.com/user-attachments/assets/2e118502-1459-49c8-aced-af62dd27ff1d" />
 
 Provides user-friendly explanations and guidance for non-specialist users.
 
@@ -125,7 +125,7 @@ Provides user-friendly explanations and guidance for non-specialist users.
 
 ### Student Mode
 
-![Student Mode](screenshots/student-mode.png)
+<img width="1910" height="972" alt="image" src="https://github.com/user-attachments/assets/d259fa32-3917-4a60-9dad-9c816dfde0db" />
 
 Transforms retrieved knowledge into structured educational material, memory aids, and examination-focused learning resources.
 
@@ -133,7 +133,7 @@ Transforms retrieved knowledge into structured educational material, memory aids
 
 ### Professional Mode
 
-![Professional Mode](screenshots/professional-mode.png)
+<img width="1905" height="974" alt="image" src="https://github.com/user-attachments/assets/b979208f-149c-4cf3-951c-444c8784a648" />
 
 Delivers structured domain-specific analysis and advanced reasoning tailored for professional and academic use cases.
 
